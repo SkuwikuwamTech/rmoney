@@ -1,9 +1,9 @@
 # rMoney — Offline-First Personal Finance & 365-Day Cash Flow Forecaster
 
-[![Website](https://img.shields.io/badge/Website-skuwikuwamtech.com-4f46e5?style=flat-square)](https://skuwikuwamtech.com/rmoney.html)
-[![Live Simulator](https://img.shields.io/badge/Try_Browser_Demo-365--Day_What--If_Simulator-10b981?style=flat-square)](https://skuwikuwamtech.com/rmoney.html#interactive-demo)
-[![Free Debt Calculator](https://img.shields.io/badge/Free_Web_Tool-Snowball_vs_Avalanche-f59e0b?style=flat-square)](https://skuwikuwamtech.com/debt-payoff-calculator.html)
-[![Download](https://img.shields.io/badge/Download-Windows_%7C_macOS_%7C_Linux_%7C_Android-6366f1?style=flat-square)](https://skuwikuwamtech.com/pricing.html#downloads)
+[![Website](https://img.shields.io/badge/Website-skuwikuwam.com-4f46e5?style=flat-square)](https://skuwikuwam.com/rmoney.html)
+[![Live Simulator](https://img.shields.io/badge/Try_Browser_Demo-365--Day_What--If_Simulator-10b981?style=flat-square)](https://skuwikuwam.com/rmoney.html#interactive-demo)
+[![Free Debt Calculator](https://img.shields.io/badge/Free_Web_Tool-Snowball_vs_Avalanche-f59e0b?style=flat-square)](https://skuwikuwam.com/debt-payoff-calculator.html)
+[![Download](https://img.shields.io/badge/Download-Windows_%7C_macOS_%7C_Linux_%7C_Android-6366f1?style=flat-square)](https://skuwikuwam.com/pricing.html#downloads)
 
 **rMoney** is a fast, privacy-focused, local-first personal finance application built with **Tauri v2**, **React 19**, **TypeScript**, **Tailwind CSS v4**, and **SQLite** (`@tauri-apps/plugin-sql`).
 
@@ -13,10 +13,10 @@ Your financial ledger lives 100% on your device—no mandatory cloud accounts, n
 
 ## Quick Links
 
-- **Product Tour & Live 365-Day "What-If" Simulator:** [skuwikuwamtech.com/rmoney.html](https://skuwikuwamtech.com/rmoney.html#interactive-demo)
-- **Download Installers (Windows, macOS, Linux, Android):** [skuwikuwamtech.com/pricing.html#downloads](https://skuwikuwamtech.com/pricing.html#downloads)
-- **Free Browser Debt Snowball vs. Avalanche Calculator:** [skuwikuwamtech.com/debt-payoff-calculator.html](https://skuwikuwamtech.com/debt-payoff-calculator.html)
-- **Comparisons:** [rMoney vs. YNAB](https://skuwikuwamtech.com/ynab-alternative.html) • [rMoney vs. Quicken & Microsoft Money](https://skuwikuwamtech.com/quicken-alternative.html)
+- **Product Tour & Live 365-Day "What-If" Simulator:** [skuwikuwam.com/rmoney.html](https://skuwikuwam.com/rmoney.html#interactive-demo)
+- **Download Installers (Windows, macOS, Linux, Android):** [skuwikuwam.com/pricing.html#downloads](https://skuwikuwam.com/pricing.html#downloads)
+- **Free Browser Debt Snowball vs. Avalanche Calculator:** [skuwikuwam.com/debt-payoff-calculator.html](https://skuwikuwam.com/debt-payoff-calculator.html)
+- **Comparisons:** [rMoney vs. YNAB](https://skuwikuwam.com/ynab-alternative.html) • [rMoney vs. Quicken & Microsoft Money](https://skuwikuwam.com/quicken-alternative.html)
 
 ---
 

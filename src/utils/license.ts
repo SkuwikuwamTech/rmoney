@@ -9,7 +9,7 @@ const LICENSE_INSTANCE_STORAGE = 'rmoney_license_instance_id';
 // Default Lemon Squeezy hosted checkout link for rMoney Pro ($29 Lifetime)
 export const DEFAULT_CHECKOUT_URL =
   'https://skuwikuwamtech.lemonsqueezy.com/checkout/buy/485af06a-9388-44c7-a506-fd1cd2c4f3e5';
-export const FALLBACK_CHECKOUT_URL = 'https://skuwikuwamtech.com/pricing.html';
+export const FALLBACK_CHECKOUT_URL = 'https://skuwikuwam.com/pricing.html';
 
 export interface LicenseInfo {
   isPro: boolean;

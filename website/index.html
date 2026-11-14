@@ -3,8 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Skuwikuwam Technologies | Sovereign Software • Sanctuary for Your Data</title>
-  <meta name="description" content="Skuwikuwam Technologies builds private, offline-first personal tools you own forever. Creators of rMoney personal finance.">
+  <title>Skuwikuwam | Sovereign Software • Sanctuaries for Your Digital Life</title>
+  <meta name="description" content="Skuwikuwam is an independent software studio engineering private, local-first, subscription-free tools you own forever. Creators of rMoney personal finance and future sovereign software.">
+  <link rel="canonical" href="https://skuwikuwam.com/">
+  <meta property="og:title" content="Skuwikuwam — Sovereign Software • Sanctuaries for Your Digital Life">
+  <meta property="og:description" content="Independent software studio crafting private, local-first, zero-subscription personal tools. Pay once, own forever. Creators of rMoney personal finance.">
+  <meta property="og:url" content="https://skuwikuwam.com/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="assets/skuwikuwam-logo.png?v=3">
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -24,24 +30,26 @@
   <nav class="sticky top-0 z-50 glass-nav">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20">
-        <!-- Brand Logo with Bear Den -->
+        <!-- Brand Logo with Bear Den Emblem -->
         <a href="index.html" class="flex items-center gap-3.5 group">
-          <img src="assets/skuwikuwam-logo.png?v=3" alt="Skuwikuwam Technologies Bear Den Logo" class="w-11 h-11 rounded-2xl shadow-lg shadow-indigo-500/25 group-hover:scale-105 transition-transform object-contain" />
+          <img src="assets/skuwikuwam-logo.png?v=3" alt="Skuwikuwam Studios Bear Den Logo" class="w-11 h-11 rounded-2xl shadow-lg shadow-indigo-500/25 group-hover:scale-105 transition-transform object-contain" />
           <div>
             <span class="text-lg font-black tracking-tight text-white block leading-tight">Skuwikuwam</span>
-            <span class="text-[10px] font-bold uppercase tracking-widest text-indigo-400 block">Technologies</span>
+            <span class="text-[10px] font-bold uppercase tracking-widest text-indigo-400 block">Studios</span>
           </div>
         </a>
 
         <!-- Desktop Navigation Links -->
         <div class="hidden md:flex items-center gap-8">
           <a href="index.html" class="text-sm font-semibold text-white transition-colors">Home</a>
+          <a href="#software" class="text-sm font-semibold text-slate-300 hover:text-white transition-colors">Software Suite</a>
           <a href="rmoney.html" class="text-sm font-semibold text-slate-300 hover:text-white transition-colors flex items-center gap-1.5">
             <span>rMoney</span>
-            <span class="text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full border border-indigo-500/30 font-bold">App</span>
+            <span class="text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full border border-indigo-500/30 font-bold">Flagship</span>
           </a>
+          <a href="debt-payoff-calculator.html" class="text-sm font-semibold text-slate-300 hover:text-white transition-colors">Free Tools</a>
           <a href="about.html" class="text-sm font-semibold text-slate-300 hover:text-white transition-colors">About & Meaning</a>
-          <a href="pricing.html" class="text-sm font-semibold text-slate-300 hover:text-white transition-colors">Pricing & Download</a>
+          <a href="pricing.html" class="text-sm font-semibold text-slate-300 hover:text-white transition-colors">Downloads</a>
         </div>
 
         <!-- Action CTA -->
@@ -49,9 +57,9 @@
           <a href="https://github.com/SkuwikuwamTech/rmoney" target="_blank" rel="noreferrer" class="p-2.5 text-slate-400 hover:text-white transition-colors" title="GitHub Repository">
             <i data-lucide="github" class="w-5 h-5"></i>
           </a>
-          <a href="pricing.html" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-indigo-600 to-indigo-500 hover:from-indigo-500 hover:to-indigo-400 text-white font-bold text-sm shadow-lg shadow-indigo-600/30 transition-all flex items-center gap-2">
-            <i data-lucide="download" class="w-4 h-4"></i>
-            <span>Get rMoney</span>
+          <a href="rmoney.html" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-indigo-600 to-indigo-500 hover:from-indigo-500 hover:to-indigo-400 text-white font-bold text-sm shadow-lg shadow-indigo-600/30 transition-all flex items-center gap-2">
+            <span>Discover rMoney</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
           </a>
         </div>
 
@@ -67,179 +75,484 @@
     <!-- Mobile Dropdown Menu -->
     <div id="mobile-menu" class="hidden md:hidden border-b border-slate-800 bg-[#0f172a]/95 px-4 pt-3 pb-6 space-y-3">
       <a href="index.html" class="block py-2 text-base font-semibold text-white">Home</a>
-      <a href="rmoney.html" class="block py-2 text-base font-semibold text-slate-300 hover:text-white">rMoney App</a>
+      <a href="#software" class="block py-2 text-base font-semibold text-slate-300 hover:text-white">Software Suite</a>
+      <a href="rmoney.html" class="block py-2 text-base font-semibold text-slate-300 hover:text-white">rMoney App (Flagship)</a>
+      <a href="debt-payoff-calculator.html" class="block py-2 text-base font-semibold text-slate-300 hover:text-white">Free Debt Calculator</a>
       <a href="about.html" class="block py-2 text-base font-semibold text-slate-300 hover:text-white">About Skuwikuwam</a>
       <a href="pricing.html" class="block py-2 text-base font-semibold text-slate-300 hover:text-white">Pricing & Downloads</a>
-      <a href="pricing.html" class="w-full mt-2 py-3 rounded-xl bg-indigo-600 text-white font-bold text-center block">
-        Download rMoney v1.0.0
+      <a href="rmoney.html" class="w-full mt-2 py-3 rounded-xl bg-indigo-600 text-white font-bold text-center block">
+        Explore rMoney
       </a>
     </div>
   </nav>
 
-  <!-- Hero Section -->
+  <!-- Hero Section: Company First -->
   <main class="relative z-10">
-    <section class="pt-20 pb-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center">
+    <section class="pt-20 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center">
       <!-- Super Badge: Meaning of Skuwikuwam -->
       <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full badge-company mb-8 text-xs font-bold tracking-wide">
         <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
-        <span>SKUWIKUWAM • MALISEET-PASSAMAQUODDY FOR “BEAR DEN” • NATURE’S SANCTUARY</span>
+        <span>SKUWIKUWAM • MALISEET-PASSAMAQUODDY FOR “BEAR DEN” • SOVEREIGN SOFTWARE</span>
       </div>
 
-      <!-- Main Headline -->
+      <!-- Main Company Headline -->
       <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight max-w-5xl mx-auto leading-tight sm:leading-none">
-        A Safe Haven for Your Finances.<br>
-        <span class="text-gradient-primary">Software Built to Protect You.</span>
+        Software Built for Sovereignty.<br>
+        <span class="text-gradient-primary">Sanctuaries for Your Digital Life.</span>
       </h1>
 
       <p class="mt-6 text-lg sm:text-xl text-slate-300 max-w-3xl mx-auto font-normal leading-relaxed">
-        Just as a bear den provides an impenetrable winter sanctuary, Skuwikuwam Technologies crafts software that shields your family’s wealth, personal plans, and records from cloud surveillance and endless subscription fees.
+        Skuwikuwam is an independent studio crafting honest, local-first personal software. In an era of invasive cloud tracking and endless monthly subscription fees, we build tools you pay for once and own forever — engineered to keep your data strictly on your own hardware.
       </p>
 
       <!-- Primary Action CTAs -->
       <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-        <a href="rmoney.html" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-gradient-to-r from-indigo-600 to-indigo-500 hover:from-indigo-500 hover:to-indigo-400 text-white font-bold text-base shadow-xl shadow-indigo-600/30 transition-all flex items-center justify-center gap-3 group">
-          <span>Explore rMoney</span>
-          <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+        <a href="#software" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-gradient-to-r from-indigo-600 to-indigo-500 hover:from-indigo-500 hover:to-indigo-400 text-white font-bold text-base shadow-xl shadow-indigo-600/30 transition-all flex items-center justify-center gap-3 group">
+          <span>Explore Software Suite</span>
+          <i data-lucide="arrow-down" class="w-5 h-5 group-hover:translate-y-1 transition-transform"></i>
         </a>
-        <a href="pricing.html" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700/80 font-bold text-base transition-all flex items-center justify-center gap-2">
-          <i data-lucide="download" class="w-5 h-5 text-indigo-400"></i>
-          <span>Download Free Edition</span>
+        <a href="about.html" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700/80 font-bold text-base transition-all flex items-center justify-center gap-2">
+          <i data-lucide="shield" class="w-5 h-5 text-indigo-400"></i>
+          <span>Our Story & Philosophy</span>
         </a>
       </div>
 
-      <!-- User OS detector badge -->
-      <div class="mt-6 flex items-center justify-center gap-2 text-xs font-semibold text-slate-400">
-        <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400"></i>
-        <span>Ready for instant download on <span class="user-detected-os text-indigo-400 font-bold">your computer</span></span>
+      <!-- Value Pillars Strip -->
+      <div class="mt-12 pt-8 border-t border-slate-800/80 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto text-left">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-indigo-500/10 border border-indigo-500/30 flex items-center justify-center text-indigo-400 shrink-0">
+            <i data-lucide="database" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <div class="text-xs font-bold text-white uppercase tracking-wider">Local-First</div>
+            <div class="text-[11px] text-slate-400">Your machine is the database</div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 shrink-0">
+            <i data-lucide="ban" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <div class="text-xs font-bold text-white uppercase tracking-wider">Zero Subscriptions</div>
+            <div class="text-[11px] text-slate-400">Pay once, own forever</div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-purple-400 shrink-0">
+            <i data-lucide="eye-off" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <div class="text-xs font-bold text-white uppercase tracking-wider">Zero Telemetry</div>
+            <div class="text-[11px] text-slate-400">No trackers or data harvest</div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 shrink-0">
+            <i data-lucide="cpu" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <div class="text-xs font-bold text-white uppercase tracking-wider">Native Craft</div>
+            <div class="text-[11px] text-slate-400">Rust & modern native speed</div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- Flagship Product Feature Banner: rMoney (Functional Focus) -->
-    <section class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-      <div class="glass-card rounded-3xl p-8 sm:p-12 border border-indigo-500/30 relative overflow-hidden glow-primary">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
-          <div class="space-y-6">
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-bold uppercase tracking-wider">
-              <i data-lucide="wallet" class="w-4 h-4"></i>
-              <span>Your Financial Command Center</span>
+    <!-- Company Manifesto & The "Bear Den" Principle -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-slate-800/60">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Left: Story & Mission Statement -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold uppercase tracking-wider">
+            <i data-lucide="feather" class="w-4 h-4"></i>
+            <span>The Independent Studio Vision</span>
+          </div>
+
+          <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight">
+            We reject the rental economy.<br>
+            <span class="text-gradient-primary">You deserve software you actually own.</span>
+          </h2>
+
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
+            In the language of the Maliseet-Passamaquoddy people, <em>Skuwikuwam</em> means “bear den.” In nature, the bear den is an impenetrable, quiet winter refuge where life gathers strength, untouched by the storms outside.
+          </p>
+
+          <p class="text-slate-400 text-sm sm:text-base leading-relaxed">
+            Modern software has lost its way. Big tech forces you to rent your tools by the month, forces your personal life onto their cloud servers, and treats your private data as monetization material. Skuwikuwam was founded on a simple conviction: <strong>software should be a tool that serves you, not a landlord that bills you.</strong>
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+            <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-800">
+              <div class="flex items-center gap-2 text-indigo-400 font-bold text-sm mb-1">
+                <i data-lucide="shield-check" class="w-4 h-4"></i>
+                <span>Private by Architecture</span>
+              </div>
+              <p class="text-xs text-slate-400">We don’t encrypt your data so we can see it — we engineer apps where your data never leaves your machine.</p>
             </div>
 
-            <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-              Total Clarity Over Every Dollar You Earn, Save, and Spend
-            </h2>
-
-            <p class="text-slate-300 text-base leading-relaxed">
-              No more guessing whether you can afford an upcoming purchase, wondering where last month’s paycheck vanished, or hunting down misplaced tax receipts. rMoney gives you instant control over your daily spending, future plans, and debt payoff in one calm, unified dashboard.
-            </p>
-
-            <!-- Real Functionality Highlights -->
-            <div class="space-y-3.5 pt-2">
-              <div class="flex items-start gap-3">
-                <div class="p-2 rounded-xl bg-indigo-500/10 text-indigo-400 flex-shrink-0 mt-0.5">
-                  <i data-lucide="target" class="w-4 h-4"></i>
-                </div>
-                <div>
-                  <h4 class="text-sm font-bold text-white">Live Monthly Budget Pacing</h4>
-                  <p class="text-xs text-slate-400 mt-0.5">See exactly how much you can spend per category today so you never face unpleasant end-of-month surprises.</p>
-                </div>
+            <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-800">
+              <div class="flex items-center gap-2 text-emerald-400 font-bold text-sm mb-1">
+                <i data-lucide="award" class="w-4 h-4"></i>
+                <span>Generational Reliability</span>
               </div>
-
-              <div class="flex items-start gap-3">
-                <div class="p-2 rounded-xl bg-purple-500/10 text-purple-400 flex-shrink-0 mt-0.5">
-                  <i data-lucide="sparkles" class="w-4 h-4"></i>
-                </div>
-                <div>
-                  <h4 class="text-sm font-bold text-white">"What-If" Life Decision Simulator</h4>
-                  <p class="text-xs text-slate-400 mt-0.5">Test big life moves before making them — test buying a car, changing jobs, or taking time off with realistic trajectory forecasts.</p>
-                </div>
-              </div>
-
-              <div class="flex items-start gap-3">
-                <div class="p-2 rounded-xl bg-emerald-500/10 text-emerald-400 flex-shrink-0 mt-0.5">
-                  <i data-lucide="paperclip" class="w-4 h-4"></i>
-                </div>
-                <div>
-                  <h4 class="text-sm font-bold text-white">Audit-Ready Receipt & Tax Vault</h4>
-                  <p class="text-xs text-slate-400 mt-0.5">Attach invoices and receipt photos directly to transactions. Export compliant PDF deduction reports in seconds at tax time.</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="pt-3 flex flex-wrap items-center gap-4">
-              <a href="rmoney.html" class="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-sm shadow-md transition-all flex items-center gap-2">
-                <span>See How rMoney Works</span>
-                <i data-lucide="arrow-right" class="w-4 h-4"></i>
-              </a>
-              <a href="pricing.html" class="px-6 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-sm font-bold border border-slate-700 transition-all">
-                Download Free Edition
-              </a>
+              <p class="text-xs text-slate-400">Using open, robust standards like SQLite, your files will still open and work 20 years from now.</p>
             </div>
           </div>
 
-          <!-- Product Visual Preview Box -->
-          <div class="relative">
-            <div class="rounded-3xl border border-slate-700/80 bg-slate-900/90 shadow-2xl p-6 space-y-5">
-              <!-- Window Mockup Bar -->
-              <div class="flex items-center justify-between border-b border-slate-800 pb-3">
-                <div class="flex items-center gap-2">
-                  <div class="w-3 h-3 rounded-full bg-rose-500/80"></div>
-                  <div class="w-3 h-3 rounded-full bg-amber-500/80"></div>
-                  <div class="w-3 h-3 rounded-full bg-emerald-500/80"></div>
-                  <span class="text-xs font-bold text-slate-300 ml-2">Monthly Budget Tracker</span>
-                </div>
-                <span class="text-[10px] font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 px-2.5 py-0.5 rounded-full border border-emerald-500/30">
-                  On Track
-                </span>
-              </div>
+          <div class="pt-2">
+            <a href="about.html" class="inline-flex items-center gap-2 text-sm font-bold text-indigo-400 hover:text-indigo-300 transition-colors">
+              <span>Read the Full Skuwikuwam Story & Manifesto</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
 
-              <!-- Functional Budget Progress Preview -->
-              <div class="space-y-4">
-                <div class="space-y-1.5">
-                  <div class="flex justify-between text-xs font-semibold">
-                    <span class="text-slate-200">Groceries & Markets</span>
-                    <span class="text-emerald-400 font-mono font-bold">$420 spent / $650 target</span>
-                  </div>
-                  <div class="h-2.5 w-full bg-slate-800 rounded-full overflow-hidden">
-                    <div class="h-full bg-emerald-500 rounded-full" style="width: 64%"></div>
-                  </div>
-                  <p class="text-[11px] text-slate-400">$230 safe to spend over the remaining 11 days</p>
-                </div>
+        <!-- Right: Studio Philosophy Card -->
+        <div class="lg:col-span-5">
+          <div class="glass-card rounded-3xl p-8 border border-slate-800/80 shadow-2xl space-y-6 relative overflow-hidden">
+            <div class="absolute -top-16 -right-16 w-44 h-44 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none"></div>
 
-                <div class="space-y-1.5">
-                  <div class="flex justify-between text-xs font-semibold">
-                    <span class="text-slate-200">Dining & Restaurants</span>
-                    <span class="text-amber-400 font-mono font-bold">$280 spent / $300 target</span>
-                  </div>
-                  <div class="h-2.5 w-full bg-slate-800 rounded-full overflow-hidden">
-                    <div class="h-full bg-amber-500 rounded-full" style="width: 93%"></div>
-                  </div>
-                  <p class="text-[11px] text-slate-400">Pacing slightly ahead of target — review recent dinners</p>
-                </div>
+            <div class="flex items-center gap-3 border-b border-slate-800 pb-4">
+              <img src="assets/skuwikuwam-logo.png?v=3" alt="Skuwikuwam Emblem" class="w-12 h-12 rounded-xl object-contain shadow" />
+              <div>
+                <h3 class="text-base font-bold text-white">The Skuwikuwam Covenant</h3>
+                <p class="text-xs text-slate-400">Our promise across every tool we release</p>
               </div>
+            </div>
 
-              <!-- Quick Action Badges -->
-              <div class="grid grid-cols-2 gap-2 pt-2 border-t border-slate-800">
-                <div class="p-2.5 bg-slate-800/60 rounded-xl border border-slate-700/50 flex items-center gap-2 text-xs text-slate-300">
-                  <i data-lucide="check" class="w-4 h-4 text-indigo-400"></i>
-                  <span>Zero Monthly Fees</span>
+            <ul class="space-y-4 text-xs sm:text-sm text-slate-300">
+              <li class="flex items-start gap-3">
+                <div class="p-1.5 rounded-lg bg-emerald-500/10 text-emerald-400 shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-4 h-4"></i>
                 </div>
-                <div class="p-2.5 bg-slate-800/60 rounded-xl border border-slate-700/50 flex items-center gap-2 text-xs text-slate-300">
-                  <i data-lucide="shield" class="w-4 h-4 text-emerald-400"></i>
-                  <span>100% Private to You</span>
+                <div>
+                  <strong class="text-white block font-semibold">100% Offline-Capable</strong>
+                  Works on planes, off-grid cabins, or during power outages. No internet required.
                 </div>
-              </div>
+              </li>
+
+              <li class="flex items-start gap-3">
+                <div class="p-1.5 rounded-lg bg-emerald-500/10 text-emerald-400 shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <strong class="text-white block font-semibold">No Recurring Monthly Rent</strong>
+                  Fair, transparent one-time purchase with perpetual licenses and lifetime software access.
+                </div>
+              </li>
+
+              <li class="flex items-start gap-3">
+                <div class="p-1.5 rounded-lg bg-emerald-500/10 text-emerald-400 shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <strong class="text-white block font-semibold">Zero Advertising & Trackers</strong>
+                  No telemetry, no tracking cookies, no Google Analytics, no third-party SDKs.
+                </div>
+              </li>
+
+              <li class="flex items-start gap-3">
+                <div class="p-1.5 rounded-lg bg-emerald-500/10 text-emerald-400 shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <strong class="text-white block font-semibold">Standard Open File Formats</strong>
+                  Complete export to SQLite, CSV, and PDF anytime. No proprietary lock-in.
+                </div>
+              </li>
+            </ul>
+
+            <div class="p-3 bg-slate-800/60 rounded-xl border border-slate-700/60 text-center">
+              <span class="text-xs font-semibold text-slate-400">
+                Created with care for people who value privacy, control, and craftsmanship.
+              </span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Why People Choose Skuwikuwam (Real User Benefits) -->
-    <section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <!-- Software Suite Section: Highlighting rMoney & Future Releases -->
+    <section id="software" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-24">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-indigo-500/10 border border-indigo-500/30 text-indigo-400 text-xs font-bold uppercase tracking-wider mb-4">
+          <i data-lucide="layers" class="w-4 h-4"></i>
+          <span>The Skuwikuwam Software Suite</span>
+        </div>
+        <h2 class="text-3xl sm:text-5xl font-black text-white tracking-tight">
+          Tools Engineered for Everyday Independence
+        </h2>
+        <p class="mt-4 text-base sm:text-lg text-slate-400 leading-relaxed">
+          We build focused, standalone applications designed to solve real problems without cloud dependencies. Here is our growing ecosystem of sovereign tools.
+        </p>
+      </div>
+
+      <!-- Flagship Spotlight: rMoney -->
+      <div class="glass-card rounded-3xl p-8 sm:p-12 border-2 border-indigo-500/40 relative overflow-hidden glow-primary mb-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <div class="flex flex-wrap items-center gap-2.5">
+              <span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-xs font-bold uppercase tracking-wider flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span>Flagship Release • Available Now</span>
+              </span>
+              <span class="px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700 text-xs font-semibold">
+                Windows • macOS • Linux • Android
+              </span>
+            </div>
+
+            <div>
+              <div class="flex items-center gap-3 mb-2">
+                <img src="assets/icon.png" alt="rMoney Emblem" class="w-10 h-10 rounded-xl shadow-md object-contain" />
+                <h3 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+                  rMoney: Personal Finance Command Center
+                </h3>
+              </div>
+              <p class="text-slate-300 text-base sm:text-lg leading-relaxed mt-2">
+                The offline-first alternative to YNAB and Quicken. Run your family accounts, budget pacing, and long-term trajectory 100% locally with an embedded SQLite database.
+              </p>
+            </div>
+
+            <!-- Key Capabilities Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <div class="flex items-start gap-3">
+                <div class="p-2 rounded-xl bg-indigo-500/10 text-indigo-400 shrink-0 mt-0.5">
+                  <i data-lucide="target" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">Live Monthly Budget Pacing</h4>
+                  <p class="text-xs text-slate-400 mt-0.5">Category envelopes with daily pacing so you always know what is safe to spend today.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <div class="p-2 rounded-xl bg-purple-500/10 text-purple-400 shrink-0 mt-0.5">
+                  <i data-lucide="sparkles" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">365-Day "What-If" Forecaster</h4>
+                  <p class="text-xs text-slate-400 mt-0.5">Simulate cash flow trajectories and major life choices up to a full year ahead.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <div class="p-2 rounded-xl bg-amber-500/10 text-amber-400 shrink-0 mt-0.5">
+                  <i data-lucide="trending-down" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">Snowball vs. Avalanche Payoff</h4>
+                  <p class="text-xs text-slate-400 mt-0.5">Side-by-side debt payoff simulator showing the exact date you become debt-free.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <div class="p-2 rounded-xl bg-emerald-500/10 text-emerald-400 shrink-0 mt-0.5">
+                  <i data-lucide="paperclip" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">Receipt & Tax Deductions Vault</h4>
+                  <p class="text-xs text-slate-400 mt-0.5">Attach receipt photos and invoices locally and generate audit-ready CPA PDF reports.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-4 flex flex-wrap items-center gap-4">
+              <a href="rmoney.html" class="px-7 py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-sm shadow-lg shadow-indigo-600/30 transition-all flex items-center gap-2">
+                <span>Explore rMoney Tour & Simulator</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <a href="pricing.html" class="px-6 py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-sm font-bold border border-slate-700 transition-all">
+                Download Free Edition / Get Pro ($29)
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Visual App Mockup Preview -->
+          <div class="lg:col-span-5">
+            <div class="rounded-3xl border border-slate-700/80 bg-slate-900/90 shadow-2xl p-6 space-y-4">
+              <!-- Window Mockup Bar -->
+              <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                <div class="flex items-center gap-2">
+                  <div class="w-3 h-3 rounded-full bg-rose-500/80"></div>
+                  <div class="w-3 h-3 rounded-full bg-amber-500/80"></div>
+                  <div class="w-3 h-3 rounded-full bg-emerald-500/80"></div>
+                  <span class="text-xs font-bold text-slate-300 ml-2">rMoney Ledger & Forecast</span>
+                </div>
+                <span class="text-[10px] font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 px-2 py-0.5 rounded-full border border-emerald-500/30">
+                  SQLite Local
+                </span>
+              </div>
+
+              <!-- Budget Progress Preview -->
+              <div class="space-y-3.5">
+                <div class="space-y-1.5">
+                  <div class="flex justify-between text-xs font-semibold">
+                    <span class="text-slate-200">Groceries & Markets</span>
+                    <span class="text-emerald-400 font-mono font-bold">$420 / $650 target</span>
+                  </div>
+                  <div class="h-2 w-full bg-slate-800 rounded-full overflow-hidden">
+                    <div class="h-full bg-emerald-500 rounded-full" style="width: 64%"></div>
+                  </div>
+                  <p class="text-[11px] text-slate-400">$230 remaining for the month • On pace</p>
+                </div>
+
+                <div class="space-y-1.5">
+                  <div class="flex justify-between text-xs font-semibold">
+                    <span class="text-slate-200">Housing & Utilities</span>
+                    <span class="text-indigo-400 font-mono font-bold">$1,450 / $1,500 target</span>
+                  </div>
+                  <div class="h-2 w-full bg-slate-800 rounded-full overflow-hidden">
+                    <div class="h-full bg-indigo-500 rounded-full" style="width: 96%"></div>
+                  </div>
+                  <p class="text-[11px] text-slate-400">All recurring bills scheduled & locked</p>
+                </div>
+              </div>
+
+              <!-- Forecast Preview Banner -->
+              <div class="p-3 bg-slate-800/60 rounded-xl border border-slate-700/50 space-y-1.5">
+                <div class="flex items-center justify-between text-xs">
+                  <span class="text-slate-300 font-bold flex items-center gap-1.5">
+                    <i data-lucide="trending-up" class="w-3.5 h-3.5 text-emerald-400"></i>
+                    <span>90-Day Projected Balance</span>
+                  </span>
+                  <span class="text-emerald-400 font-mono font-bold">+$4,820.50</span>
+                </div>
+                <div class="h-1.5 w-full bg-slate-700 rounded-full overflow-hidden">
+                  <div class="h-full bg-gradient-to-r from-indigo-500 to-emerald-400 rounded-full" style="width: 78%"></div>
+                </div>
+                <div class="flex justify-between text-[10px] text-slate-500">
+                  <span>Today</span>
+                  <span>+30 Days</span>
+                  <span>+90 Days</span>
+                </div>
+              </div>
+
+              <div class="pt-2 text-center">
+                <a href="rmoney.html" class="text-xs font-bold text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1">
+                  <span>View Full Interactive App Demo</span>
+                  <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Expanding Studio Pipeline: Future Skuwikuwam Releases -->
+      <div class="mt-16">
+        <div class="flex items-center justify-between mb-8 pb-4 border-b border-slate-800">
+          <div>
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+              The Studio Pipeline: What We Are Building Next
+            </h3>
+            <p class="text-sm text-slate-400 mt-1">
+              rMoney is just the beginning. We are expanding Skuwikuwam into a complete suite of sovereign personal tools.
+            </p>
+          </div>
+          <span class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/30 text-purple-300 text-xs font-bold uppercase tracking-wider">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+            <span>In Active Research &amp; Build</span>
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Upcoming Product 1 -->
+          <div class="glass-card p-6 rounded-3xl space-y-4 border border-slate-800 hover:border-indigo-500/50 transition-all flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="w-12 h-12 rounded-2xl bg-indigo-500/10 border border-indigo-500/30 flex items-center justify-center text-indigo-400">
+                <i data-lucide="file-text" class="w-6 h-6"></i>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="text-[10px] font-bold uppercase tracking-wider bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full border border-indigo-500/30">
+                  In Development
+                </span>
+              </div>
+              <h4 class="text-xl font-bold text-white">Sovereign Notes &amp; Records</h4>
+              <p class="text-sm text-slate-400 leading-relaxed">
+                A blazingly fast, distraction-free markdown journal and personal documentation vault. Completely offline, instant full-text search, end-to-end encrypted backup, and zero proprietary lock-in.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-500">
+              <span>Local Markdown + SQLite</span>
+              <span class="text-indigo-400 font-semibold">Coming Soon</span>
+            </div>
+          </div>
+
+          <!-- Upcoming Product 2 -->
+          <div class="glass-card p-6 rounded-3xl space-y-4 border border-slate-800 hover:border-purple-500/50 transition-all flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="w-12 h-12 rounded-2xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-purple-400">
+                <i data-lucide="shield" class="w-6 h-6"></i>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="text-[10px] font-bold uppercase tracking-wider bg-purple-500/20 text-purple-300 px-2 py-0.5 rounded-full border border-purple-500/30">
+                  Architecture &amp; Design
+                </span>
+              </div>
+              <h4 class="text-xl font-bold text-white">Family &amp; Estate Safe</h4>
+              <p class="text-sm text-slate-400 leading-relaxed">
+                An impenetrable offline emergency registry for deeds, insurance policies, medical directives, and digital legacy plans. Gives your family a safe haven without entrusting master keys to third-party clouds.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-500">
+              <span>Zero-Knowledge AES-256</span>
+              <span class="text-purple-400 font-semibold">Roadmap</span>
+            </div>
+          </div>
+
+          <!-- Upcoming Product 3 -->
+          <div class="glass-card p-6 rounded-3xl space-y-4 border border-slate-800 hover:border-emerald-500/50 transition-all flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="w-12 h-12 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400">
+                <i data-lucide="terminal" class="w-6 h-6"></i>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="text-[10px] font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-300 px-2 py-0.5 rounded-full border border-emerald-500/30">
+                  Free Utility
+                </span>
+              </div>
+              <h4 class="text-xl font-bold text-white">Debt Payoff Calculator</h4>
+              <p class="text-sm text-slate-400 leading-relaxed">
+                Our free standalone web application comparing Debt Snowball vs. Avalanche amortization schedules. Runs 100% in your browser with zero signups, zero cookies, and instant CSV export.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs">
+              <span class="text-slate-500">100% Free Web App</span>
+              <a href="debt-payoff-calculator.html" class="text-emerald-400 hover:text-emerald-300 font-bold inline-flex items-center gap-1">
+                <span>Launch Tool</span>
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Studio Manifesto Guarantee Banner -->
+        <div class="mt-8 p-6 rounded-2xl bg-gradient-to-r from-indigo-950/40 via-purple-950/20 to-slate-900 border border-indigo-500/20 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div class="flex items-center gap-4">
+            <div class="p-3 rounded-xl bg-indigo-500/10 text-indigo-400 flex-shrink-0">
+              <i data-lucide="check-circle-2" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h5 class="text-sm font-bold text-white">The Skuwikuwam Single-License Promise</h5>
+              <p class="text-xs text-slate-400 mt-0.5">Every new application released by Skuwikuwam will strictly honor our no-subscription covenant: buy once, own perpetually, keep your data local.</p>
+            </div>
+          </div>
+          <a href="about.html" class="px-5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-bold border border-slate-700 whitespace-nowrap transition-colors">
+            Our Software Creed
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Sovereign Software Matters Section -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-slate-800/60">
       <div class="text-center max-w-3xl mx-auto mb-14">
-        <h2 class="text-xs font-bold uppercase tracking-widest text-indigo-400 mb-3">Designed For Everyday Peace of Mind</h2>
+        <h2 class="text-xs font-bold uppercase tracking-widest text-indigo-400 mb-3">Engineered For Your Peace of Mind</h2>
         <p class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-          How Skuwikuwam Changes Your Financial Life
+          Why People Choose Skuwikuwam Over Cloud Big Tech
         </p>
       </div>
 
@@ -251,7 +564,7 @@
           </div>
           <h3 class="text-lg font-bold text-white">Your Personal Sanctuary</h3>
           <p class="text-sm text-slate-400 leading-relaxed">
-            No bank credentials stored on stranger's servers. Your money stays your private family business.
+            No personal records stored on stranger's servers. Your data stays strictly your own family's business.
           </p>
         </div>
 
@@ -260,9 +573,9 @@
           <div class="w-12 h-12 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400">
             <i data-lucide="wifi-off" class="w-6 h-6"></i>
           </div>
-          <h3 class="text-lg font-bold text-white">Works Anywhere</h3>
+          <h3 class="text-lg font-bold text-white">Runs Anywhere, Always</h3>
           <p class="text-sm text-slate-400 leading-relaxed">
-            On a plane, cabin retreat, or power outage — your financial dashboard never locks you out or buffers.
+            On a plane, cabin retreat, or power outage — your software never locks you out, buffers, or loses sync.
           </p>
         </div>
 
@@ -273,37 +586,46 @@
           </div>
           <h3 class="text-lg font-bold text-white">Say Goodbye to Monthly Rent</h3>
           <p class="text-sm text-slate-400 leading-relaxed">
-            Tired of paying $100+/year just to look at your own budget? Pay once, enjoy forever.
+            Tired of paying $100+/year per tool just to organize your life? Pay once, enjoy lifetime updates and ownership.
           </p>
         </div>
 
         <!-- Benefit 4 -->
         <div class="glass-card p-6 rounded-3xl space-y-3">
           <div class="w-12 h-12 rounded-2xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-purple-400">
-            <i data-lucide="trending-down" class="w-6 h-6"></i>
+            <i data-lucide="lock" class="w-6 h-6"></i>
           </div>
-          <h3 class="text-lg font-bold text-white">Crush Debt Faster</h3>
+          <h3 class="text-lg font-bold text-white">Data You Actually Own</h3>
           <p class="text-sm text-slate-400 leading-relaxed">
-            Built-in Snowball & Avalanche payoff planners show you the exact date you become completely debt-free.
+            Standard databases and open formats you can export, back up, and inspect anytime. No hostage situations.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- Bottom CTA -->
+    <!-- Bottom Studio CTA -->
     <section class="py-20 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto text-center">
       <div class="glass-card rounded-3xl p-10 sm:p-16 border border-indigo-500/30 space-y-6 glow-primary">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full badge-company text-xs font-bold tracking-wide">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          <span>RECLAIM YOUR DIGITAL SOVEREIGNTY</span>
+        </div>
+
         <h2 class="text-3xl sm:text-5xl font-black text-white tracking-tight">
-          Step Into Your Financial Sanctuary
+          Step Into the Skuwikuwam Sanctuary
         </h2>
         <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto font-normal">
-          Experience stress-free budgeting, smart future simulations, and lifetime software ownership today.
+          Experience personal finance without subscriptions through rMoney, explore our free tools, and join a growing movement for software sovereignty.
         </p>
         <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
-          <a href="pricing.html" class="px-8 py-4 rounded-2xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-base shadow-xl transition-all">
-            Download rMoney v1.0.0
+          <a href="rmoney.html" class="px-8 py-4 rounded-2xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-base shadow-xl transition-all flex items-center justify-center gap-2">
+            <span>Explore rMoney</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
           </a>
-          <a href="about.html" class="px-8 py-4 rounded-2xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-bold text-base transition-all">
+          <a href="pricing.html" class="px-8 py-4 rounded-2xl bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 font-bold text-base transition-all">
+            Download Free Edition
+          </a>
+          <a href="about.html" class="px-8 py-4 rounded-2xl bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 font-bold text-base transition-all">
             The Skuwikuwam Story
           </a>
         </div>
@@ -317,30 +639,34 @@
       <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
         <div class="space-y-4">
           <div class="flex items-center gap-3">
-            <img src="assets/skuwikuwam-logo.png?v=3" alt="Skuwikuwam Technologies Bear Den Logo" class="w-9 h-9 rounded-xl object-contain shadow" />
-            <span class="font-bold text-white text-base">Skuwikuwam Technologies</span>
+            <img src="assets/skuwikuwam-logo.png?v=3" alt="Skuwikuwam Studios Bear Den Logo" class="w-9 h-9 rounded-xl object-contain shadow" />
+            <span class="font-bold text-white text-base">Skuwikuwam Studios</span>
           </div>
           <p class="text-xs text-slate-400 leading-relaxed">
-            <em>Skuwikuwam</em> is Maliseet/Passamaquoddy for “bear den” — our promise to engineer secure sanctuaries for your personal data and digital life.
+            <em>Skuwikuwam</em> is Maliseet/Passamaquoddy for “bear den” — our promise to engineer secure sanctuaries for your personal data, finances, and digital tools.
           </p>
+          <div class="text-[11px] text-slate-500">
+            Domain: <a href="https://skuwikuwam.com" class="text-indigo-400 hover:underline">skuwikuwam.com</a>
+          </div>
         </div>
 
         <div>
-          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-300 mb-4">rMoney &amp; Free Tools</h4>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-300 mb-4">Software Suite</h4>
           <ul class="space-y-2 text-xs text-slate-400">
-            <li><a href="rmoney.html" class="hover:text-white transition-colors">Feature Tour &amp; Live Simulator</a></li>
+            <li><a href="rmoney.html" class="text-indigo-400 hover:text-indigo-300 font-semibold transition-colors flex items-center gap-1"><span>rMoney (Flagship App)</span><i data-lucide="arrow-up-right" class="w-3 h-3"></i></a></li>
             <li><a href="debt-payoff-calculator.html" class="text-emerald-400 hover:text-emerald-300 font-semibold transition-colors">Free Debt Snowball Calculator</a></li>
+            <li><a href="pricing.html#downloads" class="hover:text-white transition-colors">Downloads (Win • Mac • Linux • Android)</a></li>
             <li><a href="ynab-alternative.html" class="hover:text-white transition-colors">rMoney vs. YNAB ($109/yr)</a></li>
             <li><a href="quicken-alternative.html" class="hover:text-white transition-colors">rMoney vs. Quicken &amp; MS Money</a></li>
-            <li><a href="pricing.html#downloads" class="hover:text-white transition-colors">Download Free / Pro ($29)</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-300 mb-4">Company</h4>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-300 mb-4">Company &amp; Philosophy</h4>
           <ul class="space-y-2 text-xs text-slate-400">
-            <li><a href="about.html" class="hover:text-white transition-colors">About & Meaning</a></li>
-            <li><a href="about.html#manifesto" class="hover:text-white transition-colors">Privacy Manifesto</a></li>
+            <li><a href="about.html" class="hover:text-white transition-colors">About & Meaning of Skuwikuwam</a></li>
+            <li><a href="about.html#manifesto" class="hover:text-white transition-colors">The Sovereign Privacy Manifesto</a></li>
+            <li><a href="about.html#origin" class="hover:text-white transition-colors">Wabanaki Bear Den Heritage</a></li>
             <li><a href="https://github.com/SkuwikuwamTech/rmoney" target="_blank" class="hover:text-white transition-colors">Open GitHub Repository</a></li>
           </ul>
         </div>
@@ -348,17 +674,17 @@
         <div>
           <h4 class="text-xs font-bold uppercase tracking-wider text-slate-300 mb-4">Support & Contact</h4>
           <p class="text-xs text-slate-400 leading-relaxed mb-3">
-            Direct developer support:
+            Direct developer support and inquiries:
           </p>
-          <a href="mailto:support@skuwikuwamtech.com" class="text-xs text-indigo-400 hover:text-indigo-300 font-semibold block">
-            support@skuwikuwamtech.com
+          <a href="mailto:support@skuwikuwam.com" class="text-xs text-indigo-400 hover:text-indigo-300 font-semibold block">
+            support@skuwikuwam.com
           </a>
         </div>
       </div>
 
       <div class="border-t border-slate-800/60 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
-        <p>&copy; 2026 Skuwikuwam Technologies. All rights reserved. Nature's Sanctuary for Your Finances.</p>
-        <p class="font-semibold text-slate-400">Windows • macOS • Linux</p>
+        <p>&copy; 2026 Skuwikuwam Studios. All rights reserved. Nature's Sanctuary for Your Software.</p>
+        <p class="font-semibold text-slate-400">Windows • macOS • Linux • Android</p>
       </div>
     </div>
   </footer>
