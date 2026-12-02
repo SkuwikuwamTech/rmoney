@@ -163,7 +163,11 @@ async function executePostScheduledBill(
   }
 }
 
-const BillsPage = () => {
+interface BillsPageProps {
+  onRefresh?: () => Promise<void>;
+}
+
+const BillsPage = ({ onRefresh }: BillsPageProps) => {
   const { formatCurrency, formatDate, currency } = useRegionalSettings();
   const [bills, setBills] = useState<ScheduledTransaction[]>([]);
   const [accounts, setAccounts] = useState<Account[]>([]);
@@ -306,6 +310,7 @@ const BillsPage = () => {
       }
 
       if (autoEnteredCount > 0) {
+        if (onRefresh) await onRefresh();
         return await loadData();
       }
 
@@ -559,6 +564,7 @@ const BillsPage = () => {
 
       setPostingBill(null);
       await loadData();
+      if (onRefresh) await onRefresh();
 
       if (res.isCompleted) {
         alert('This closed-ended series has ended! The final payment has been entered into your register.');

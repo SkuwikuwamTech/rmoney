@@ -259,13 +259,23 @@ const App = () => {
   const [availableUpdate, setAvailableUpdate] = useState<AppUpdateInfo | null>(null);
   const [isUpdateModalOpen, setIsUpdateModalOpen] = useState(false);
 
-  const refreshAccounts = async () => {
+  const loadAccounts = async () => {
     const db = await getDb();
     const result = (await db.select('SELECT * FROM accounts ORDER BY name ASC')) as Account[];
     setAccounts(result);
+  };
+
+  const refreshAccounts = async () => {
+    await loadAccounts();
     // Notify automated background cloud sync watcher
     window.dispatchEvent(new CustomEvent('rmoney_data_mutated'));
   };
+
+  useEffect(() => {
+    if (!loading && !isVaultLocked && (activePage === 'accounts' || activePage === 'dashboard')) {
+      loadAccounts().catch(() => {});
+    }
+  }, [activePage, loading, isVaultLocked]);
 
   useEffect(() => {
     const handleSyncComplete = () => {
@@ -366,12 +376,13 @@ const App = () => {
             proStatus={proStatus}
             onTriggerUpgrade={triggerUpgradeModal}
             initialAccountId={transactionsFilterAccountId}
+            onRefresh={refreshAccounts}
           />
         );
       case 'budget':
         return <BudgetPage />;
       case 'bills':
-        return <BillsPage />;
+        return <BillsPage onRefresh={refreshAccounts} />;
       case 'forecast':
         return <ForecastPage proStatus={proStatus} onTriggerUpgrade={triggerUpgradeModal} />;
       case 'reports':

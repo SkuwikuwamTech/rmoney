@@ -27,9 +27,10 @@ interface TransactionsPageProps {
   proStatus?: boolean;
   onTriggerUpgrade?: (reason: 'accounts_limit' | 'what_if_locked' | 'reports_locked' | 'general' | 'receipts_locked') => void;
   initialAccountId?: number | 'all';
+  onRefresh?: () => Promise<void>;
 }
 
-const TransactionsPage = ({ proStatus = false, onTriggerUpgrade, initialAccountId = 'all' }: TransactionsPageProps) => {
+const TransactionsPage = ({ proStatus = false, onTriggerUpgrade, initialAccountId = 'all', onRefresh }: TransactionsPageProps) => {
   const { formatCurrency, formatDate, currency } = useRegionalSettings();
   const [transactions, setTransactions] = useState<Transaction[]>([]);
   const [accounts, setAccounts] = useState<Account[]>([]);
@@ -63,6 +64,7 @@ const TransactionsPage = ({ proStatus = false, onTriggerUpgrade, initialAccountI
       setTransactions((prev) =>
         prev.map((item) => (item.id === tx.id ? { ...item, status: next } : item))
       );
+      if (onRefresh) onRefresh().catch(() => {});
     } catch (e) {
       console.error('Error updating transaction status:', e);
     }
@@ -104,6 +106,7 @@ const TransactionsPage = ({ proStatus = false, onTriggerUpgrade, initialAccountI
       }
       setIsReconciling(false);
       await loadData();
+      if (onRefresh) await onRefresh();
     } catch (e) {
       console.error('Error saving reconciliation:', e);
       alert('Failed to save reconciliation.');
@@ -442,6 +445,7 @@ const TransactionsPage = ({ proStatus = false, onTriggerUpgrade, initialAccountI
 
       setEditingTx(null);
       await loadData();
+      if (onRefresh) await onRefresh();
     } catch (e) {
       console.error('Error saving edited transaction:', e);
       alert('Failed to save transaction changes.');
@@ -663,6 +667,7 @@ const TransactionsPage = ({ proStatus = false, onTriggerUpgrade, initialAccountI
         memo: '',
       });
       await loadData();
+      if (onRefresh) await onRefresh();
     } catch (e) {
       console.error('Add transaction error:', e);
       alert('Failed to add transaction.');
@@ -691,6 +696,7 @@ const TransactionsPage = ({ proStatus = false, onTriggerUpgrade, initialAccountI
       ]);
       await db.execute('DELETE FROM transactions WHERE id = ?', [tx.id]);
       await loadData();
+      if (onRefresh) await onRefresh();
     } catch (e) {
       console.error('Delete transaction error:', e);
       alert('Failed to delete transaction.');
