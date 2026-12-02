@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
     })
     .then((data) => {
       if (!data) return;
-      const tag = data.tag_name || 'v1.0.2';
+      const tag = data.tag_name || 'v1.0.19';
 
       // Update version badge
       document.querySelectorAll('.latest-version-tag').forEach((el) => {
